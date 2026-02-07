@@ -1,0 +1,12 @@
+{
+  "val_top1": 0.011834319526627219,
+  "val_top5": 0.05062458908612755,
+  "val_legality_rate": 0.06728029804952881,
+  "val_n": 4563,
+  "vs_heuristic": {
+    "n_games": 20,
+    "ml_wins": 0,
+    "heuristic_wins": 1,
+    "draws": 19
+  }
+}

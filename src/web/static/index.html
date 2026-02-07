@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Chess Bot UI</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/chessboard-js/1.0.0/chessboard-1.0.0.min.css">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+  <div class="page">
+    <header class="top">
+      <div>
+        <div class="title">Chess Bot</div>
+        <div class="subtitle">Drag pieces to move. No typing required.</div>
+      </div>
+      <div class="pill" id="turnPill">—</div>
+    </header>
+
+    <section class="panel">
+      <div class="controls">
+        <label>
+          Bot mode
+          <select id="mode">
+            <option value="random">Random</option>
+            <option value="heuristic" selected>Heuristic</option>
+            <option value="ml">ML (if trained)</option>
+          </select>
+        </label>
+
+        <label>
+          Your color
+          <select id="you">
+            <option value="white" selected>White</option>
+            <option value="black">Black</option>
+          </select>
+        </label>
+
+        <button id="newGame">New Game</button>
+      </div>
+
+      <div class="status" id="status">Click “New Game” to start.</div>
+    </section>
+
+    <main class="main">
+      <div class="boardCard">
+        <div id="board"></div>
+        <div class="hint">Tip: If you play as Black, the bot will move first.</div>
+      </div>
+
+      <aside class="side">
+        <div class="card">
+          <div class="cardTitle">Moves</div>
+          <pre id="moveList" class="moves"></pre>
+        </div>
+        <div class="card">
+          <div class="cardTitle">Notes</div>
+          <div class="notes">
+            <div>• Drag pieces to play.</div>
+            <div>• Promotions auto-queen (or you’ll be prompted).</div>
+            <div>• If ML isn’t trained yet, choose Random/Heuristic.</div>
+          </div>
+        </div>
+      </aside>
+    </main>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/chess.js/0.10.3/chess.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/chessboard-js/1.0.0/chessboard-1.0.0.min.js"></script>
+  <script src="/static/app.js"></script>
+</body>
+</html>

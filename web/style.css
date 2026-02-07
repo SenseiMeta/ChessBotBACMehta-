@@ -1,0 +1,61 @@
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  margin: 0;
+  padding: 1rem;
+  background: #f5f5f5;
+}
+.container {
+  max-width: 500px;
+  margin: 0 auto;
+}
+h1 {
+  margin-top: 0;
+}
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+  align-items: center;
+}
+.controls label { display: flex; align-items: center; gap: 0.25rem; }
+.controls select, .controls input[type="text"] { padding: 0.25rem; }
+#newGame {
+  padding: 0.4rem 0.8rem;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+#newGame:hover { background: #1d4ed8; }
+.status {
+  margin-bottom: 0.5rem;
+  min-height: 1.5rem;
+  font-weight: 500;
+}
+#board {
+  margin: 0 auto 1rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+.move-input {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+  align-items: center;
+}
+.move-input input { padding: 0.35rem; width: 120px; }
+#submitMove {
+  padding: 0.35rem 0.75rem;
+  background: #16a34a;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+#submitMove:hover { background: #15803d; }
+.move-list {
+  font-size: 0.9rem;
+  color: #374151;
+}
